@@ -3,7 +3,7 @@
 ## 1. Dados do Perfil (Settings → Profile)
 
 - **Name:** `Caio Rosa`
-- **Bio (156 chars):** `Full-Stack Engineer & Product Owner | Angular · TypeScript · Python/Django · React Native · Applied AI (LLMs) | 5+ yrs building & leading production systems`
+- **Bio (158 chars):** `Full-Stack Engineer & Product Owner | Angular · TypeScript · Java/Spring Boot · Python · React Native · Applied AI | 5+ yrs building & leading production apps`
 - **Location:** `Belo Horizonte, MG, Brazil`
 - **Website:** `https://www.linkedin.com/in/caio-augusto-c-rosa-430185a7/`
 

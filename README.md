@@ -14,9 +14,9 @@
 
 ## Full-Stack Engineer & Product Owner bridging architecture and business
 
-I design, lead, and ship production web, mobile, and AI-enabled software — with **5+ years of experience** spanning frontend architecture, full-stack engineering, and product ownership. My specialty is taking complex operational and SaaS products from **roadmap and Figma specs to maintainable Angular/TypeScript, Python/Django, and LLM-powered systems**.
+I design, lead, and ship production web, mobile, and AI-enabled software — with **5+ years of experience** spanning frontend architecture, full-stack engineering, and product ownership. My specialty is taking complex operational and SaaS products from **roadmap and Figma specs to maintainable Angular/TypeScript, Java/Spring Boot, Python/Django, and LLM-powered systems**.
 
-`Angular` · `TypeScript` · `React` · `React Native` · `Python` · `Django` · `PostgreSQL` · `LLM APIs`
+`Angular` · `TypeScript` · `Java` · `Spring Boot` · `Python` · `Django` · `React` · `React Native` · `PostgreSQL` · `LLM APIs`
 
 ---
 
@@ -71,7 +71,7 @@ Led engineering workflows, code reviews, and technical architecture across front
 ## Core stack
 
 - **Frontend & Mobile:** Angular, TypeScript, React, Vue, React Native (iOS & Android), HTML5, CSS3, SCSS, Tailwind CSS, Figma
-- **Backend & Data:** Python, Django, REST APIs, PostgreSQL, MySQL, SQL Server, Firebase/Firestore, Supabase
+- **Backend & Data:** Java, Spring Boot, Python, Django, REST APIs, PostgreSQL, MySQL, SQL Server, Firebase/Firestore, Supabase
 - **AI & Engineering Practices:** LLM API Integration, Microservices, System Architecture, Automated Testing, Git, Scrum, Kanban
 
 ---

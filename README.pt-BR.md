@@ -14,9 +14,9 @@
 
 ## Engenheiro Full-Stack & Product Owner conectando arquitetura e negócio
 
-Projeto, lidero e entrego software em produção para web, mobile e IA aplicada — com **mais de 5 anos de experiência** unindo arquitetura frontend, engenharia full-stack e gestão de produto. Minha especialidade é levar sistemas operacionais e SaaS complexos **do roadmap e Figma até aplicações robustas em Angular/TypeScript, Python/Django e integrações com LLMs**.
+Projeto, lidero e entrego software em produção para web, mobile e IA aplicada — com **mais de 5 anos de experiência** unindo arquitetura frontend, engenharia full-stack e gestão de produto. Minha especialidade é levar sistemas operacionais e SaaS complexos **do roadmap e Figma até aplicações robustas em Angular/TypeScript, Java/Spring Boot, Python/Django e integrações com LLMs**.
 
-`Angular` · `TypeScript` · `React` · `React Native` · `Python` · `Django` · `PostgreSQL` · `APIs de LLMs`
+`Angular` · `TypeScript` · `Java` · `Spring Boot` · `Python` · `Django` · `React` · `React Native` · `PostgreSQL` · `APIs de LLMs`
 
 ---
 
@@ -71,7 +71,7 @@ Gestão de fluxos de trabalho, revisões de código e arquitetura técnica para 
 ## Stack principal
 
 - **Frontend & Mobile:** Angular, TypeScript, React, Vue, React Native (iOS & Android), HTML5, CSS3, SCSS, Tailwind CSS, Figma
-- **Backend & Dados:** Python, Django, APIs REST, PostgreSQL, MySQL, SQL Server, Firebase/Firestore, Supabase
+- **Backend & Dados:** Java, Spring Boot, Python, Django, APIs REST, PostgreSQL, MySQL, SQL Server, Firebase/Firestore, Supabase
 - **IA & Engenharia:** Integração com APIs de LLMs, Microsserviços, Arquitetura de Software, Testes Automatizados, Git, Scrum, Kanban
 
 ---
