@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kogn.us architecture diagram: Angular Web and React Native clients communicate through REST APIs and microservices to LLM orchestration pipelines and relational data storage">
+  <title>Kogn.us — Applied AI SaaS Architecture</title>
+  <desc>End-to-end architecture showing Angular web PWA and React Native mobile clients connecting via API contracts and microservices to LLM generation pipelines (summaries, exercises, student support) backed by MySQL and Redis.</desc>
+  <defs>
+    <linearGradient id="archBgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="edgeCyanL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="edgeAmberL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <marker id="arrowCyanL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369A1"/>
+    </marker>
+    <marker id="arrowAmberL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .flow-edge { stroke-dasharray: 5 5; animation: archFlow 14s linear infinite; }
+      @keyframes archFlow {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -100; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-edge { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#archBgLight)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="36" y="38" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="#0369A1">
+    KOGN.US · APPLIED AI EDUCATIONAL SAAS — SYSTEM ARCHITECTURE
+  </text>
+  <rect x="978" y="21" width="186" height="24" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.5"/>
+  <text x="1071" y="37" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#92400E">PO &amp; LEAD DEVELOPER</text>
+  <line x1="36" y1="56" x2="1164" y2="56" stroke="#E2E8F0" stroke-width="1"/>
+
+  <g transform="translate(36, 82)">
+    <text x="0" y="0" class="mono" font-size="10.5" letter-spacing="1.2" fill="#475569">01 · CLIENT SURFACES</text>
+
+    <rect x="0" y="14" width="224" height="78" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="16" y="40" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Angular Web App (PWA)</text>
+    <text x="16" y="60" class="mono" font-size="11.5" fill="#0369A1">TypeScript · Figma UX/UI</text>
+    <text x="16" y="78" class="sans" font-size="11.5" fill="#475569">Responsive · Automated tests</text>
+
+    <rect x="0" y="108" width="224" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <text x="16" y="134" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">React Native Mobile</text>
+    <text x="16" y="154" class="mono" font-size="11.5" fill="#334155">iOS &amp; Android lifecycle</text>
+    <text x="16" y="172" class="sans" font-size="11.5" fill="#475569">Shared API contracts &amp; reviews</text>
+  </g>
+
+  <path d="M 260 135 C 296 135, 296 175, 332 175" fill="none" stroke="url(#edgeCyanL)" stroke-width="2" class="flow-edge" marker-end="url(#arrowCyanL)"/>
+  <path d="M 260 229 C 296 229, 296 193, 332 193" fill="none" stroke="url(#edgeCyanL)" stroke-width="2" class="flow-edge" marker-end="url(#arrowCyanL)"/>
+
+  <g transform="translate(338, 82)">
+    <text x="0" y="0" class="mono" font-size="10.5" letter-spacing="1.2" fill="#475569">02 · CORE API &amp; SERVICES</text>
+
+    <rect x="0" y="14" width="242" height="172" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="18" y="44" class="sans" font-size="15" font-weight="700" fill="#0F172A">REST API &amp; Microservices</text>
+    <text x="18" y="65" class="mono" font-size="11.5" fill="#4338CA">Laravel · PHP · Queues</text>
+    <line x1="18" y1="80" x2="224" y2="80" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="18" y="104" class="sans" font-size="12.5" fill="#334155">• Typed API contracts</text>
+    <text x="18" y="126" class="sans" font-size="12.5" fill="#334155">• Auth &amp; student context</text>
+    <text x="18" y="148" class="sans" font-size="12.5" fill="#334155">• Async job orchestration</text>
+    <text x="18" y="170" class="sans" font-size="12.5" fill="#334155">• Rate limits &amp; guardrails</text>
+  </g>
+
+  <line x1="580" y1="184" x2="640" y2="184" stroke="#D97706" stroke-width="2" class="flow-edge" marker-end="url(#arrowAmberL)"/>
+
+  <g transform="translate(648, 82)">
+    <text x="0" y="0" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B45309">03 · LLM ORCHESTRATION</text>
+
+    <rect x="0" y="14" width="242" height="172" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.6" stroke-width="1.3"/>
+    <text x="18" y="44" class="sans" font-size="15" font-weight="700" fill="#78350F">LLM API Integration</text>
+    <text x="18" y="65" class="mono" font-size="11.5" fill="#B45309">Structured AI Pipelines</text>
+    <line x1="18" y1="80" x2="224" y2="80" stroke="#FDE68A" stroke-width="1"/>
+    <text x="18" y="104" class="sans" font-size="12.5" fill="#451A03">• Automated class summaries</text>
+    <text x="18" y="126" class="sans" font-size="12.5" fill="#451A03">• Adaptive exercise generation</text>
+    <text x="18" y="148" class="sans" font-size="12.5" fill="#451A03">• Interactive student Q&amp;A</text>
+    <text x="18" y="170" class="sans" font-size="12.5" fill="#451A03">• Predictable JSON outputs</text>
+  </g>
+
+  <path d="M 890 175 C 918 175, 918 135, 942 135" fill="none" stroke="#0369A1" stroke-width="2" class="flow-edge" marker-end="url(#arrowCyanL)"/>
+  <path d="M 890 193 C 918 193, 918 229, 942 229" fill="none" stroke="#0369A1" stroke-width="2" class="flow-edge" marker-end="url(#arrowCyanL)"/>
+
+  <g transform="translate(948, 82)">
+    <text x="0" y="0" class="mono" font-size="10.5" letter-spacing="1.2" fill="#475569">04 · DATA &amp; PRODUCT</text>
+
+    <rect x="0" y="14" width="216" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <text x="16" y="40" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">MySQL + Redis</text>
+    <text x="16" y="60" class="mono" font-size="11.5" fill="#475569">Persistence &amp; Caching</text>
+    <text x="16" y="78" class="sans" font-size="11.5" fill="#475569">Generated assets &amp; state</text>
+
+    <rect x="0" y="108" width="216" height="78" rx="10" fill="#F0F9FF" stroke="#0369A1" stroke-opacity="0.45" stroke-width="1.3"/>
+    <text x="16" y="134" class="sans" font-size="14.5" font-weight="700" fill="#0F172A">Roadmap Feedback</text>
+    <text x="16" y="154" class="mono" font-size="11.5" fill="#0369A1">Backlog · Prioritization</text>
+    <text x="16" y="172" class="sans" font-size="11.5" fill="#475569">Stakeholder alignment</text>
+  </g>
+
+  <text x="36" y="298" class="mono" font-size="11" fill="#64748B">
+    Architecture owned end-to-end: product discovery → API contracts → Angular/React Native delivery → LLM integration.
+  </text>
+</svg>
